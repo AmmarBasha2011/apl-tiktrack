@@ -1,20 +1,20 @@
 {
-  "name": "tiktrack",
-  "package": "tikTrack",
-  "version": "1.0.0",
-  "title": "مكتبة tiktrack — مكتبة tiktrack للغة APL للغة APL",
-  "description": "مكتبة tiktrack للغة APL. كلمات عربية للغة APL تلف حزمة tiktrack.",
-  "entry": "tiktrack_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tikTrack"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tiktrack"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tiktrack"
+ "name": "tiktrack",
+ "package": "tikTrack",
+ "version": "1.0.0",
+ "title": "مكتبة tiktrack للغة APL",
+ "description": "مكتبة tiktrack للغة APL. كلمات عربية للغة APL تلف حزمة tiktrack.",
+ "entry": "tiktrack_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tikTrack"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tiktrack"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tiktrack"
 }
